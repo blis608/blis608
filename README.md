@@ -1,16 +1,61 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Irene Kirima</h1>
 
-<!--
-**blis608/blis608** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Frontend Developer • UI/UX Enthusiast • React Developer
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🌱 Currently learning Full Stack Development
+- 💻 Passionate about modern UI/UX
+- ⚡ Building responsive and animated web apps
+- 🎯 Focused on React and JavaScript
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- HTML
+- CSS
+- JavaScript
+- React
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express
+- MongoDB
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Figma
+
+---
+
+## 📌 Featured Projects
+
+### 🌟 Portfolio Website
+Modern animated portfolio built with React and Tailwind CSS.
+
+🔗 Portfolio:
+https://blis608.github.io/my-portfolio/
+
+🔗 Repository:
+https://github.com/blis608/my-portfolio
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/blis608
+
+---
+
+<p align="center">
+✨ Thanks for visiting my profile ✨
+</p>
